@@ -1,0 +1,4 @@
+.row { display: flex; align-items: center; margin-bottom: 16rpx; }
+.lbl { width: 90rpx; color: #6b4f2a; }
+.picker { padding: 10rpx 24rpx; background: #f0e9da; border-radius: 8rpx; min-width: 160rpx; }
+.notes { margin: 12rpx 0; color: #3b6ea5; font-size: 28rpx; }

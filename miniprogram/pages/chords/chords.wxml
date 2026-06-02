@@ -1,0 +1,23 @@
+<view class="container">
+  <view class="card">
+    <view class="title">和弦</view>
+    <view class="row">
+      <text class="lbl">根音</text>
+      <picker range="{{roots}}" value="{{rootIndex}}" bindchange="onRootChange">
+        <view class="picker">{{roots[rootIndex]}}</view>
+      </picker>
+    </view>
+    <view class="row">
+      <text class="lbl">类型</text>
+      <picker range="{{chords}}" range-key="name" value="{{chordIndex}}" bindchange="onChordChange">
+        <view class="picker">{{chords[chordIndex].name}}</view>
+      </picker>
+    </view>
+    <view class="notes">构成音：{{noteNames}}</view>
+    <button size="mini" class="btn-primary" bindtap="favorite">收藏此和弦</button>
+  </view>
+  <view class="card" wx:if="{{instrument}}">
+    <fretboard instrument="{{instrument}}" activePcs="{{activePcs}}"
+      rootPc="{{rootPc}}" showNames="{{true}}" maxFret="{{12}}" />
+  </view>
+</view>

@@ -1,0 +1,4 @@
+{
+  "navigationBarTitleText": "和弦",
+  "usingComponents": { "fretboard": "/components/fretboard/fretboard" }
+}
