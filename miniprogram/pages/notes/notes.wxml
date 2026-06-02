@@ -1,0 +1,12 @@
+<view class="container">
+  <view class="card">
+    <view class="title">指板音名</view>
+    <button size="mini" class="btn-primary" bindtap="toggleNames">
+      {{showNames ? '隐藏音名（自测）' : '显示音名'}}
+    </button>
+  </view>
+  <view class="card" wx:if="{{instrument}}">
+    <fretboard instrument="{{instrument}}" activePcs="{{[0,1,2,3,4,5,6,7,8,9,10,11]}}"
+      rootPc="{{-1}}" showNames="{{showNames}}" maxFret="{{12}}" />
+  </view>
+</view>

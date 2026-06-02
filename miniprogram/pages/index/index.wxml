@@ -1,0 +1,7 @@
+<view class="container">
+  <view class="card title">🎸 吉他乐理学习</view>
+  <view class="card" bindtap="go" data-url="/pages/notes/notes">指板音名 · 记忆每根弦的音</view>
+  <view class="card" bindtap="go" data-url="/pages/scales/scales">音阶 · 指板高亮</view>
+  <view class="card" bindtap="go" data-url="/pages/chords/chords">和弦 · 构成与指板位置</view>
+  <view class="card" bindtap="go" data-url="/pages/favorites/favorites">我的收藏</view>
+</view>
