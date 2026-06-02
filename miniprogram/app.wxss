@@ -1,0 +1,15 @@
+page {
+  background: #f5f2ea;
+  font-family: -apple-system, "PingFang SC", sans-serif;
+  color: #2b2b2b;
+}
+.container { padding: 24rpx; }
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0,0,0,0.06);
+}
+.title { font-size: 34rpx; font-weight: 600; margin-bottom: 16rpx; }
+.btn-primary { background: #8a5a2b; color: #fff; }

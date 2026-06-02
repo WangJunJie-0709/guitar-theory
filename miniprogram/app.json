@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/notes/notes",
+    "pages/scales/scales",
+    "pages/chords/chords",
+    "pages/favorites/favorites"
+  ],
+  "window": {
+    "navigationBarTitleText": "吉他乐理",
+    "navigationBarBackgroundColor": "#3b2f2f",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f5f2ea"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
