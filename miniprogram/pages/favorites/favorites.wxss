@@ -1,0 +1,5 @@
+.fav-item { display: flex; justify-content: space-between; align-items: center; }
+.fav-name { font-size: 32rpx; font-weight: 600; }
+.fav-type { font-size: 24rpx; color: #8a7a5a; margin-top: 6rpx; }
+.del { color: #b5341f; font-size: 28rpx; }
+.empty { color: #8a7a5a; }
