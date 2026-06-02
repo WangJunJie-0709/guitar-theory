@@ -15,11 +15,11 @@ Page({
     noteNames: [],
   },
   onLoad() {
-    Promise.all([api.getInstrument('guitar-standard'), api.getChords()]).then(
-      ([inst, chords]) => {
+    Promise.all([api.getInstrument('guitar-standard'), api.getChords()])
+      .then(([inst, chords]) => {
         this.setData({ instrument: inst, chords }, this.recompute);
-      }
-    );
+      })
+      .catch(() => wx.showToast({ title: '加载失败，请确认后端已启动', icon: 'none' }));
   },
   onRootChange(e) {
     this.setData({ rootIndex: +e.detail.value }, this.recompute);
@@ -38,8 +38,9 @@ Page({
   favorite() {
     const root = this.data.roots[this.data.rootIndex];
     const chord = this.data.chords[this.data.chordIndex];
-    api.addFavorite('chord', { root, chord: chord.id, name: root + chord.symbol }).then(() => {
-      wx.showToast({ title: '已收藏' });
-    });
+    api
+      .addFavorite('chord', { root, chord: chord.id, name: root + chord.symbol })
+      .then(() => wx.showToast({ title: '已收藏' }))
+      .catch(() => wx.showToast({ title: '收藏失败', icon: 'none' }));
   },
 });
