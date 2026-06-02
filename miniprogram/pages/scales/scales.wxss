@@ -1,0 +1,5 @@
+.row { display: flex; align-items: center; margin-bottom: 16rpx; }
+.lbl { width: 90rpx; color: #6b4f2a; }
+.picker {
+  padding: 10rpx 24rpx; background: #f0e9da; border-radius: 8rpx; min-width: 160rpx;
+}

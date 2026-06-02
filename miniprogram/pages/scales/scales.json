@@ -1,0 +1,4 @@
+{
+  "navigationBarTitleText": "音阶",
+  "usingComponents": { "fretboard": "/components/fretboard/fretboard" }
+}

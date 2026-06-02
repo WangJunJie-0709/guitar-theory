@@ -1,0 +1,22 @@
+<view class="container">
+  <view class="card">
+    <view class="title">音阶</view>
+    <view class="row">
+      <text class="lbl">根音</text>
+      <picker range="{{roots}}" value="{{rootIndex}}" bindchange="onRootChange">
+        <view class="picker">{{roots[rootIndex]}}</view>
+      </picker>
+    </view>
+    <view class="row">
+      <text class="lbl">类型</text>
+      <picker range="{{scales}}" range-key="name" value="{{scaleIndex}}" bindchange="onScaleChange">
+        <view class="picker">{{scales[scaleIndex].name}}</view>
+      </picker>
+    </view>
+    <button size="mini" class="btn-primary" bindtap="favorite">收藏此音阶</button>
+  </view>
+  <view class="card" wx:if="{{instrument}}">
+    <fretboard instrument="{{instrument}}" activePcs="{{activePcs}}"
+      rootPc="{{rootPc}}" showNames="{{true}}" maxFret="{{12}}" />
+  </view>
+</view>
