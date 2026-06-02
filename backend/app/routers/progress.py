@@ -1,9 +1,15 @@
+from datetime import datetime, timezone
+
 from fastapi import APIRouter, Depends
 from pydantic import BaseModel
 from sqlmodel import Session, select
 
 from app.database import get_session
 from app.models import Progress
+
+
+def _now() -> datetime:
+    return datetime.now(timezone.utc)
 
 
 class ProgressIn(BaseModel):
@@ -50,6 +56,7 @@ def report_progress(body: ProgressIn, session: Session = Depends(get_session)):
     row.attempts += 1
     if body.correct:
         row.correct += 1
+    row.updated_at = _now()
     session.add(row)
     session.commit()
     session.refresh(row)
