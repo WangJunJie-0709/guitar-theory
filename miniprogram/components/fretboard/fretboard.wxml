@@ -1,0 +1,16 @@
+<view class="fb">
+  <view class="fb-row fb-fretnums">
+    <view class="fb-open">0</view>
+    <view wx:for="{{frets}}" wx:key="*this" wx:if="{{item > 0}}" class="fb-fretnum">{{item}}</view>
+  </view>
+  <view wx:for="{{grid}}" wx:for-index="si" wx:for-item="string" wx:key="si" class="fb-row">
+    <view
+      wx:for="{{string}}" wx:for-index="fi" wx:for-item="cell" wx:key="fi"
+      class="fb-cell {{fi===0 ? 'fb-open-cell' : ''}}"
+      data-s="{{si}}" data-f="{{fi}}" bindtap="onTapCell">
+      <view wx:if="{{cell.active}}" class="dot {{cell.isRoot ? 'dot-root' : ''}}">
+        <text wx:if="{{showNames}}">{{cell.name}}</text>
+      </view>
+    </view>
+  </view>
+</view>
