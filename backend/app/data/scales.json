@@ -1,0 +1,8 @@
+[
+  { "id": "major",            "name": "大调",       "intervals": [0, 2, 4, 5, 7, 9, 11] },
+  { "id": "natural_minor",    "name": "自然小调",   "intervals": [0, 2, 3, 5, 7, 8, 10] },
+  { "id": "harmonic_minor",   "name": "和声小调",   "intervals": [0, 2, 3, 5, 7, 8, 11] },
+  { "id": "major_pentatonic", "name": "大调五声",   "intervals": [0, 2, 4, 7, 9] },
+  { "id": "minor_pentatonic", "name": "小调五声",   "intervals": [0, 3, 5, 7, 10] },
+  { "id": "blues",            "name": "布鲁斯音阶", "intervals": [0, 3, 5, 6, 7, 10] }
+]

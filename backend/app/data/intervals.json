@@ -1,0 +1,15 @@
+[
+  { "semitones": 0,  "name": "纯一度", "short": "P1" },
+  { "semitones": 1,  "name": "小二度", "short": "m2" },
+  { "semitones": 2,  "name": "大二度", "short": "M2" },
+  { "semitones": 3,  "name": "小三度", "short": "m3" },
+  { "semitones": 4,  "name": "大三度", "short": "M3" },
+  { "semitones": 5,  "name": "纯四度", "short": "P4" },
+  { "semitones": 6,  "name": "三全音", "short": "TT" },
+  { "semitones": 7,  "name": "纯五度", "short": "P5" },
+  { "semitones": 8,  "name": "小六度", "short": "m6" },
+  { "semitones": 9,  "name": "大六度", "short": "M6" },
+  { "semitones": 10, "name": "小七度", "short": "m7" },
+  { "semitones": 11, "name": "大七度", "short": "M7" },
+  { "semitones": 12, "name": "纯八度", "short": "P8" }
+]

@@ -1,0 +1,11 @@
+[
+  { "id": "maj",  "name": "大三和弦",   "symbol": "",     "intervals": [0, 4, 7] },
+  { "id": "min",  "name": "小三和弦",   "symbol": "m",    "intervals": [0, 3, 7] },
+  { "id": "dim",  "name": "减三和弦",   "symbol": "dim",  "intervals": [0, 3, 6] },
+  { "id": "aug",  "name": "增三和弦",   "symbol": "aug",  "intervals": [0, 4, 8] },
+  { "id": "sus2", "name": "挂二和弦",   "symbol": "sus2", "intervals": [0, 2, 7] },
+  { "id": "sus4", "name": "挂四和弦",   "symbol": "sus4", "intervals": [0, 5, 7] },
+  { "id": "maj7", "name": "大七和弦",   "symbol": "maj7", "intervals": [0, 4, 7, 11] },
+  { "id": "min7", "name": "小七和弦",   "symbol": "m7",   "intervals": [0, 3, 7, 10] },
+  { "id": "dom7", "name": "属七和弦",   "symbol": "7",    "intervals": [0, 4, 7, 10] }
+]

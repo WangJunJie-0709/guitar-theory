@@ -1,0 +1,9 @@
+[
+  {
+    "id": "guitar-standard",
+    "name": "吉他（标准定弦）",
+    "string_count": 6,
+    "tuning": ["E4", "B3", "G3", "D3", "A2", "E2"],
+    "fret_count": 22
+  }
+]
